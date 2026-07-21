@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Age Calculator - Calculate Your Exact Age in Years, Months, Days & Seconds
+    </title>
+    <meta
+      name="description"
+      content="Free online Age Calculator. Instantly calculate your exact age in years, months, days, hours, minutes and seconds. Get your zodiac sign, birthstone, birthday countdown and age difference between two dates."
+    />
+    <meta
+      name="keywords"
+      content="age calculator, calculate age, date of birth calculator, age in days, age in months, zodiac calculator, birthday countdown, age difference calculator"
+    />
+    <link rel="canonical" href="https://example.com/" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Age Calculator - Calculate Your Exact Age Instantly"
+    />
+    <meta
+      property="og:description"
+      content="Calculate your exact age in years, months, days, hours, minutes and seconds. Free, fast, and accurate age calculator with zodiac info and birthday countdown."
+    />
+    <meta property="og:url" content="https://example.com/" />
+    <meta property="og:image" content="https://example.com/og-image.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Age Calculator - Calculate Your Exact Age Instantly"
+    />
+    <meta
+      name="twitter:description"
+      content="Free online tool to calculate your exact age, zodiac sign, birthstone and birthday countdown."
+    />
+    <meta name="twitter:image" content="https://example.com/og-image.jpg" />
+
+    <!-- Search Console verification placeholder -->
+    <meta
+      name="google-site-verification"
+      content="PLACEHOLDER_VERIFICATION_CODE"
+    />
+
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Schema.org WebApplication -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Age Calculator",
+        "url": "https://example.com/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Free online age calculator that computes exact age in years, months, days, hours, minutes, seconds, plus zodiac sign, birthstone and birthday countdown."
+      }
+    </script>
+
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://example.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Age Calculator",
+            "item": "https://example.com/#calculator"
+          }
+        ]
+      }
+    </script>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How accurate is this age calculator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It calculates your exact age down to the second based on the date and time you enter."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I calculate age between two custom dates?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, use the Age Difference Calculator section to compare any two dates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this tool store my birth date?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, all calculations happen locally in your browser. Nothing is sent to a server."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Google Analytics placeholder -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script> -->
+    <!-- Google Tag Manager placeholder -->
+    <!-- <script>(function(w,d,s,l,i){...})(window,document,'script','dataLayer','GTM-XXXXXXX');</script> -->
+    <!-- Microsoft Clarity placeholder -->
+    <!-- <script>(function(c,l,a,r,i,t,y){...})(window, document, "clarity", "script", "CLARITY_ID");</script> -->
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="#" class="logo" aria-label="Age Calculator Home">📅 AgeCalc</a>
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="#calculator">Calculator</a></li>
+            <li><a href="#difference">Age Difference</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <button
+          id="themeToggle"
+          class="theme-toggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <span id="themeIcon">🌙</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <h1>Age Calculator</h1>
+          <p class="hero-sub">
+            Find your exact age in years, months, days, hours, minutes and
+            seconds — instantly, accurately, and completely free.
+          </p>
+        </div>
+      </section>
+
+      <!-- Top Banner Ad -->
+      <!-- Top Banner Ad -->
+
+      <!-- Calculator -->
+      <section id="calculator" class="calculator-section container">
+        <div class="card glass" aria-labelledby="calcHeading">
+          <h2 id="calcHeading" class="visually-hidden">Age Calculator Form</h2>
+          <form id="ageForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="birthDate"
+                  >Date of Birth <span class="required">*</span></label
+                >
+                <input
+                  type="date"
+                  id="birthDate"
+                  name="birthDate"
+                  required
+                  aria-required="true"
+                  aria-describedby="birthDateError"
+                />
+                <span id="birthDateError" class="error-msg" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="birthTime"
+                  >Time of Birth <span class="optional">(optional)</span></label
+                >
+                <input type="time" id="birthTime" name="birthTime" step="1" />
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                Calculate Age
+              </button>
+              <button type="button" id="resetBtn" class="btn btn-ghost">
+                Reset
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div
+          id="resultsCard"
+          class="card glass results-card"
+          hidden
+          aria-live="polite"
+        >
+          <div id="birthdayCelebration" class="celebration" hidden>
+            🎉 Happy Birthday! 🎉
+          </div>
+
+          <h2>Your Exact Age</h2>
+          <div class="live-age-grid">
+            <div class="age-unit">
+              <span id="ageYears">0</span><label>Years</label>
+            </div>
+            <div class="age-unit">
+              <span id="ageMonths">0</span><label>Months</label>
+            </div>
+            <div class="age-unit">
+              <span id="ageDays">0</span><label>Days</label>
+            </div>
+            <div class="age-unit">
+              <span id="ageHours">0</span><label>Hours</label>
+            </div>
+            <div class="age-unit">
+              <span id="ageMinutes">0</span><label>Minutes</label>
+            </div>
+            <div class="age-unit">
+              <span id="ageSeconds">0</span><label>Seconds</label>
+            </div>
+          </div>
+
+          <h3>Totals</h3>
+          <ul class="totals-list">
+            <li>Total Months: <strong id="totalMonths">-</strong></li>
+            <li>Total Weeks: <strong id="totalWeeks">-</strong></li>
+            <li>Total Days: <strong id="totalDays">-</strong></li>
+            <li>Total Hours: <strong id="totalHours">-</strong></li>
+            <li>Total Minutes: <strong id="totalMinutes">-</strong></li>
+            <li>Total Seconds: <strong id="totalSeconds">-</strong></li>
+          </ul>
+
+          <h3>Next Birthday</h3>
+          <p id="birthdayCountdown">-</p>
+
+          <h3>Zodiac & Birth Info</h3>
+          <ul class="zodiac-list">
+            <li>Zodiac Sign: <strong id="zodiacSign">-</strong></li>
+            <li>Birthstone: <strong id="birthstone">-</strong></li>
+            <li>Birth Season: <strong id="birthSeason">-</strong></li>
+            <li>Day of Week Born: <strong id="dayOfWeek">-</strong></li>
+          </ul>
+
+          <div class="form-actions">
+            <button type="button" id="copyBtn" class="btn btn-secondary">
+              Copy Results
+            </button>
+            <button type="button" id="printBtn" class="btn btn-secondary">
+              Print
+            </button>
+            <button type="button" id="shareBtn" class="btn btn-secondary">
+              Share
+            </button>
+            <button type="button" id="pdfBtn" class="btn btn-secondary">
+              Download as PDF
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- In-content Ad -->
+      <!-- In-content Ad -->
+
+      <!-- Age Difference -->
+      <section id="difference" class="calculator-section container">
+        <div class="card glass">
+          <h2>Age Difference Calculator</h2>
+          <form id="diffForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="dateA">First Date</label>
+                <input type="date" id="dateA" required />
+              </div>
+              <div class="form-group">
+                <label for="dateB">Second Date</label>
+                <input type="date" id="dateB" required />
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                Compare Dates
+              </button>
+            </div>
+            <span id="diffError" class="error-msg" role="alert"></span>
+          </form>
+          <div
+            id="diffResult"
+            class="diff-result"
+            hidden
+            aria-live="polite"
+          ></div>
+        </div>
+      </section>
+
+      <!-- Sidebar Ad -->
+      <!-- Sidebar Ad -->
+
+      <!-- SEO Content -->
+      <section class="content-section container">
+        <article>
+          <h2>What is an Age Calculator?</h2>
+          <p>
+            An age calculator is a digital tool that determines the exact amount
+            of time that has passed between a person's date of birth and the
+            current date, or any other reference date. Rather than manually
+            counting years, months, and days on a calendar — a process that is
+            tedious and prone to error, especially when accounting for leap
+            years and varying month lengths — an age calculator automates the
+            entire process using precise date arithmetic.
+          </p>
+          <p>
+            Modern age calculators, like this one, go far beyond a simple "how
+            old am I" answer. They break your age down into every meaningful
+            unit: years, months, days, hours, minutes, and even seconds,
+            updating live as time passes. This level of granularity is useful
+            for a variety of purposes, from filling out official documents that
+            require an exact age, to satisfying simple curiosity about
+            milestones such as your "10,000th day alive."
+          </p>
+          <p>
+            Beyond raw numbers, a well-built age calculator often layers in
+            cultural and astrological context. This includes your zodiac sign
+            based on your birth date, the traditional birthstone associated with
+            your birth month, the season you were born in, and the day of the
+            week you arrived on. These details add a personal, shareable
+            dimension to what would otherwise be a purely mathematical exercise.
+          </p>
+          <p>
+            Age calculators are also widely used in professional and
+            administrative contexts. Schools use age-based eligibility cutoffs
+            for enrollment, HR departments verify age for employment
+            eligibility, insurance companies calculate premiums based on precise
+            age, and legal documents frequently require exact age at the time of
+            signing. In all these cases, having a fast, accurate, and free tool
+            removes friction from what would otherwise be a manual calculation.
+          </p>
+          <p>
+            Finally, an age calculator that includes an age difference feature
+            extends its usefulness to comparing any two dates — not just "now"
+            versus a birth date. This is commonly used to calculate the age gap
+            between siblings, partners, or historical figures, or to determine
+            the exact duration between any two events, such as a wedding
+            anniversary or a project's start and end dates.
+          </p>
+        </article>
+
+        <article>
+          <h2>How to Use the Age Calculator</h2>
+          <ol>
+            <li>
+              Select your <strong>date of birth</strong> using the date picker.
+            </li>
+            <li>
+              Optionally, enter your <strong>time of birth</strong> for
+              second-level precision.
+            </li>
+            <li>
+              Click <strong>Calculate Age</strong> to instantly see your
+              results.
+            </li>
+            <li>
+              Review your exact age, totals, zodiac details, and birthday
+              countdown.
+            </li>
+            <li>
+              Use <strong>Copy</strong>, <strong>Print</strong>,
+              <strong>Share</strong>, or <strong>Download as PDF</strong> to
+              save or share your results.
+            </li>
+            <li>
+              Scroll to the <strong>Age Difference Calculator</strong> to
+              compare any two dates.
+            </li>
+          </ol>
+        </article>
+
+        <article>
+          <h2>Features</h2>
+          <ul class="feature-list">
+            <li>
+              <strong>Live updating age</strong> — your age ticks forward every
+              second.
+            </li>
+            <li>
+              <strong>Complete breakdown</strong> — years, months, days, hours,
+              minutes, seconds.
+            </li>
+            <li>
+              <strong>Totals view</strong> — see your age converted entirely
+              into one unit, such as total days lived.
+            </li>
+            <li>
+              <strong>Zodiac & birthstone lookup</strong> — automatic based on
+              your birth date.
+            </li>
+            <li>
+              <strong>Birthday countdown</strong> — know exactly how long until
+              your next birthday.
+            </li>
+            <li>
+              <strong>Age difference tool</strong> — compare any two dates.
+            </li>
+            <li>
+              <strong>Dark & light mode</strong> — auto-detects your system
+              theme and remembers your choice.
+            </li>
+            <li>
+              <strong>Export options</strong> — copy, print, share, or save as
+              PDF.
+            </li>
+            <li>
+              <strong>Fully accessible</strong> — keyboard-friendly and
+              screen-reader compatible.
+            </li>
+          </ul>
+        </article>
+
+        <article>
+          <h2>Benefits</h2>
+          <p>
+            Using an online age calculator saves time, eliminates manual
+            counting errors, and provides instant, shareable results. It's
+            useful for administrative paperwork, curiosity-driven milestones,
+            astrology enthusiasts, and anyone who needs to compare two dates
+            precisely — all without installing any software or creating an
+            account.
+          </p>
+        </article>
+
+        <article>
+          <h2>Common Use Cases</h2>
+          <ul class="feature-list">
+            <li>
+              Filling out job applications or legal forms requiring exact age.
+            </li>
+            <li>Checking school or sports league age-eligibility cutoffs.</li>
+            <li>Finding the exact age gap between siblings or partners.</li>
+            <li>Counting down to a milestone birthday.</li>
+            <li>
+              Calculating the duration of a project, relationship, or event.
+            </li>
+          </ul>
+        </article>
+
+        <article>
+          <h2>Age Calculation Formula</h2>
+          <p>
+            At its core, age calculation subtracts the birth date from the
+            current date. The calculator first determines full elapsed years by
+            comparing month and day values, then computes remaining months and
+            days by working through each calendar month's actual length
+            (accounting for leap years in February). Total units — such as total
+            days or total hours — are derived by converting the full elapsed
+            duration in milliseconds into the target unit.
+          </p>
+        </article>
+
+        <!-- Bottom Ad -->
+        <!-- Bottom Ad -->
+
+        <article id="faq">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>How accurate is this age calculator?</h3>
+            <p>
+              It calculates down to the exact second when you provide a time of
+              birth, using precise date-time arithmetic.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Do I need to enter my time of birth?</h3>
+            <p>
+              No, it's optional. Without it, the calculator assumes midnight for
+              hour-level figures.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Can I calculate someone else's age?</h3>
+            <p>Yes, simply enter their date of birth instead of your own.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does the tool account for leap years?</h3>
+            <p>Yes, leap years are fully accounted for in all calculations.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is the Age Difference Calculator for?</h3>
+            <p>
+              It compares any two dates and shows the exact difference in years,
+              months, and days.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Is my birth date stored anywhere?</h3>
+            <p>
+              No. All calculations run locally in your browser; nothing is sent
+              to a server.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>How is my zodiac sign determined?</h3>
+            <p>
+              It's calculated automatically from your birth month and day using
+              standard zodiac date ranges.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>What birthstone system does this use?</h3>
+            <p>
+              It uses the modern Western birthstone list, one gemstone per birth
+              month.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Can I download my results?</h3>
+            <p>
+              Yes, use the Download as PDF button, which opens your browser's
+              print-to-PDF option.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Does this work on mobile?</h3>
+            <p>
+              Yes, the tool is fully responsive and works on phones, tablets,
+              and desktops.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>What happens if I enter a future date?</h3>
+            <p>
+              The tool will show a validation error, since a birth date cannot
+              be in the future.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Can I share my results?</h3>
+            <p>
+              Yes, use the Share button to share via your device's native share
+              menu, or Copy to paste elsewhere.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Does it update in real time?</h3>
+            <p>Yes, your exact age refreshes every second once calculated.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is "Birth Season"?</h3>
+            <p>
+              It's the meteorological season (spring, summer, autumn, winter)
+              corresponding to your birth date, based on the Northern
+              Hemisphere.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Is this tool free?</h3>
+            <p>Yes, it's completely free with no sign-up required.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Bottom Banner Ad -->
+    <!-- Bottom Banner Ad -->
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-grid">
+        <div>
+          <h4>AgeCalc</h4>
+          <p>A fast, free, and accurate age calculator.</p>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Disclaimer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; <span id="year"></span> AgeCalc. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
